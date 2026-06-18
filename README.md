@@ -1,16 +1,29 @@
-## Hi there 👋
+# Hi, I'm Ryhanna 👋
 
-<!--
-**engineeredbyry/engineeredbyry** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+A computer science student focused on building software engineering projects and improving coding skills.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 💻 About Me
+- 🎓 CS student at Syracuse University
+- 🌱 Learning HTML, CSS, JavaScript, and many more
+- ☕ Fueled by coffee
+- 🐶 Dog lover
+
+---
+
+## 🚀 Projects
+- My first ever HTML/CSS personal site (early version) (https://k8wq93.csb.app/)
+
+---
+
+## 🛠️ Tech Stack
+- HTML, CSS 
+- JavaScript 
+- Git & GitHub
+
+---
+
+## 📫 Contact
+- Email: ryhanna.college@gmail.com
+- LinkedIn: www.linkedin.com/in/ryhannahc
